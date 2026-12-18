@@ -1,0 +1,31 @@
+.wedbuild-gallery {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    padding-right: 140px;
+}
+
+.wedbuild-side-image {
+    width: 220px;
+    max-width: 35%;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 575.98px) {
+    .wedbuild-gallery {
+        max-width: 500px;
+        padding-right: 0;
+        padding-bottom: 90px;
+    }
+
+    .wedbuild-side-image {
+        width: 180px;
+        max-width: 45%;
+        top: auto;
+        right: 4%;
+        bottom: 0;
+        transform: none;
+    }
+}
