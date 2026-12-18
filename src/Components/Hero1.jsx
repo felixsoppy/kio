@@ -1,6 +1,6 @@
 import Navbar from "../Components/Navbar"
 import background from "../images/backgrond.jpg"
-import vector from "../images/vector.png"
+import vector from "../images/Vector.png"
 import global from "../images/global.png"
 import bolt from "../images/bolt.png"
 
